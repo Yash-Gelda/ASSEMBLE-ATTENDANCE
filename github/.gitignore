@@ -1,0 +1,20 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+.env
+*.db
+venv/
+.venv/
+
+# Flutter / Mobile
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

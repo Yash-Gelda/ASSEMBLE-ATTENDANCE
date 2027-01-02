@@ -1901,39 +1901,44 @@ class _StudentDashboardScreenState extends State<StudentDashboardScreen> {
                                   ],
                                 ),
                               ),
-                              Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text(
-                                    '$attendedCount / $totalSessions Classes',
-                                    style: const TextStyle(
-                                      color: Colors.white,
-                                      fontSize: 20,
-                                      fontWeight: FontWeight.bold,
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      '$attendedCount / $totalSessions Classes',
+                                      style: const TextStyle(
+                                        color: Colors.white,
+                                        fontSize: 20,
+                                        fontWeight: FontWeight.bold,
+                                      ),
                                     ),
-                                  ),
-                                  const SizedBox(height: 8),
-                                  Wrap(
-                                    spacing: 6,
-                                    children: [
-                                      Chip(
-                                        visualDensity: VisualDensity.compact,
-                                        label: Text('P: $presentCount'),
-                                        backgroundColor: Colors.green.shade100,
-                                      ),
-                                      Chip(
-                                        visualDensity: VisualDensity.compact,
-                                        label: Text('L: $lateCount'),
-                                        backgroundColor: Colors.orange.shade100,
-                                      ),
-                                      Chip(
-                                        visualDensity: VisualDensity.compact,
-                                        label: Text('A: $absentCount'),
-                                        backgroundColor: Colors.red.shade100,
-                                      ),
-                                    ],
-                                  ),
-                                ],
+                                    const SizedBox(height: 8),
+                                    Wrap(
+                                      spacing: 6,
+                                      runSpacing: 4,
+                                      children: [
+                                        Chip(
+                                          visualDensity: VisualDensity.compact,
+                                          label: Text('P: $presentCount'),
+                                          backgroundColor:
+                                              Colors.green.shade100,
+                                        ),
+                                        Chip(
+                                          visualDensity: VisualDensity.compact,
+                                          label: Text('L: $lateCount'),
+                                          backgroundColor:
+                                              Colors.orange.shade100,
+                                        ),
+                                        Chip(
+                                          visualDensity: VisualDensity.compact,
+                                          label: Text('A: $absentCount'),
+                                          backgroundColor: Colors.red.shade100,
+                                        ),
+                                      ],
+                                    ),
+                                  ],
+                                ),
                               ),
                             ],
                           ),
